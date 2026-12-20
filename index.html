@@ -1,0 +1,53 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roller</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Fate Decider</h1>
+    <div id="wrapperBox" class="wrapper">
+        <h2><wbr>
+            Will <input type="text" class="actionInput" id="actionDescription" value="Action.."> 
+            happen? Click the button below to roll a number!
+        </h2>
+        <div id="sectionLeft">
+            <div class="inputBoxes">
+                <div class="inputSliderText">
+                    <h3>How likely is your scenario? (1-5)</h3>
+                </div>
+                <div class="inputSlider">
+                    <input type="range" min="1" max="5" value="3" class="slider" id="likelinessSlider">
+                </div>
+                <div class="inputSliderText">
+                    <h3>How random is the situation (how likely is EVERYTHING to happen)? (1-5)</h3>
+                </div>
+                <div class="inputSlider">
+                    <input type="range" min="1" max="5" value="3" class="slider" id="randomSlider">
+                </div>
+                
+            </div>
+                <div resultArea>
+                    <div class="buttons">
+                        <button id="buttonOK">Roll dice</button>
+                    </div>
+                    <div id="results" class="results">
+                        <div id="resultDiv"></div>
+                    </div>
+                </div>
+                
+        </div>
+        <div id="sectionRight">
+            <div id="latestResult">
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.jsx"></script>
+    
+    
+</body>
+</html>
