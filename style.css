@@ -1,8 +1,10 @@
 body {
-    background-color: #0b092d;
+    background-color: #050427;
     color: #ffffff;
-    border: 20px solid #050322;
-    height: 95vh;
+    border: 1rem solid #030525f2;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
 }
 
 head {
@@ -12,14 +14,11 @@ head {
 
 h1 {
     font-family: "Helvetica", sans-serif;
-    font-size: 3rem;
-    top: -20px;
-    background-color: #05022a;
+    font-size: 3em;
     text-shadow: 0px 4px 5px rgba(128, 155, 208, 0.742), 0px 2px 3px rgba(235, 242, 255, 0.902), 0px 1px 1px rgba(0, 0, 0, 0.9);
     justify-content: center;
     display:flex;
 }
-
 
 
 h2 {
@@ -47,14 +46,6 @@ p {
 }
 
 
-
-.actionInput {
-    
-    border-color: #05022a;
-    background-color: #0b092d;
-    color: rgb(225, 225, 239);
-}
-
 inputSliderText {
     font-family: "Times New Roman", serif;
     font-size: 1.5rem;
@@ -62,12 +53,18 @@ inputSliderText {
     text-align: center;
 }
 
+.actionInput {
+    position: relative;
+    top: 0.1rem;
+    border-color: #05022a;
+    background-color: #0b092d;
+    color: rgb(225, 225, 239);
+}
 
 .inputSlider {
     opacity: 1;
     width: 25px;
     height: 20px;
-    background: #05022a;
     cursor: pointer;
     transition: opacity .2s;
     border-radius: 3px;
@@ -77,34 +74,27 @@ inputSliderText {
 .buttons {
     text-shadow: 0px 2px 3px rgba(128, 155, 208, 0.742), 0px 2px 3px rgba(216, 230, 255, 0.902), 0px 1px 1px rgba(0, 0, 0, 0.9);
     justify-content: center;
-    position: absolute;
-    top: 45.5vh;
+    position: relative;
+    top: 5vh;
 }
 
 .buttons:hover {
     transition: opacity .2s;
 }
 
-.actionInput {
-    position: relative;
-    top: 10px;
-}
-
-.resultArea {
-    top: 50vh;
-}
 
 .results {
     text-shadow: 0px 2px 3px rgba(128, 155, 208, 0.742), 0px 2px 3px rgba(216, 230, 255, 0.902), 0px 1px 1px rgba(0, 0, 0, 0.9);
     justify-content: center;
-    position: absolute;
-    top: 50vh;
+    position: relative;
+    top: 8vh;
     overflow:hidden;
-    width: 400px;
+    width: 30vw;
     white-space: pre-line;
     background-color: #0d0a2e;
     overflow-y: scroll;
-    height: 200px;
+    height: 38vh;
+    display: block;
 
 }
 
@@ -121,12 +111,39 @@ inputSliderText {
 }
 
 .wrapper {
-    width:100%;
-    max-width: 1000px;
-    height: 700px;
-    margin: 0 auto;
-    padding: 20px;
+    height: 75vh;
+    margin: auto;
+    padding: 2.5rem;
     background-color: #1e1a50;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
 }
 
 
+@media screen and (width <= 600px) {
+  
+  h1 {
+    font-size: 2.7em;
+  }
+  .buttons{
+    top: 2vh;
+  }
+  .results
+  {
+    top:2vh;
+    width:25vh;
+    height:15vh;
+  }
+  .sectionLeftClass
+  {
+    font-size: 1em;
+  }
+  .body 
+  {
+    background-color: #050427;
+    border: 1rem solid #030525f2;
+  }
+
+
+}

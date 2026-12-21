@@ -22,7 +22,7 @@ document.getElementById("buttonOK").addEventListener("click", function (){
     let randomLuck = Math.random();
     let criticalText = criticalHitCalc(randomLuck);
     let resultDiv = document.getElementById("resultDiv");
-    textResult = document.createTextNode("The result of " + action.value + " was a " + criticalText + " " +successText+".\n"); 
+    textResult = document.createTextNode("> " + action.value + " was a " + criticalText + " " +successText+".\n"); 
     resultDiv.appendChild(textResult);
     resultBox.scrollIntoView({behavior: "smooth", block: "end"});
 });
@@ -45,13 +45,13 @@ function successTextCalc(success) {
     let successText = "";
     switch (success) {
         case 1:
-            successText = "success.";
+            successText = "success";
             break;
         case 0:
-            successText = "failure.";
+            successText = "failure";
             break;
         case -1:
-            successText = "error.";
+            successText = "error";
             break;
     }
     console.log("successtext is "+ successText);
