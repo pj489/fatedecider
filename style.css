@@ -1,3 +1,9 @@
+
+
+li {
+    color: white;
+}
+
 body {
     background-color: #050427;
     color: #ffffff;
@@ -7,11 +13,6 @@ body {
     flex-grow: 1;
 }
 
-head {
-    background-color: #050322;
-}
-
-
 h1 {
     font-family: "Helvetica", sans-serif;
     font-size: 3em;
@@ -19,7 +20,6 @@ h1 {
     justify-content: center;
     display:flex;
 }
-
 
 h2 {
     font-family: "Times New Roman", serif;
@@ -40,17 +40,8 @@ h3 {
 p {
     font-family: "Times New Roman", serif;
     font-size: 1rem;
-    top: -20px;
     text-shadow: 0px 4px 5px rgba(128, 155, 208, 0.742), 0px 2px 3px rgba(235, 242, 255, 0.902), 0px 1px 1px rgba(0, 0, 0, 0.9);
     text-align: left;
-}
-
-
-inputSliderText {
-    font-family: "Times New Roman", serif;
-    font-size: 1.5rem;
-    text-shadow: 0px 4px 5px rgba(128, 155, 208, 0.742), 0px 2px 3px rgba(235, 242, 255, 0.902), 0px 1px 1px rgba(0, 0, 0, 0.9);
-    text-align: center;
 }
 
 .actionInput {
@@ -61,12 +52,16 @@ inputSliderText {
     color: rgb(225, 225, 239);
 }
 
+.inputSliderText {
+    font-family: "Times New Roman", serif;
+    font-size: 1.5rem;
+    text-shadow: 0px 4px 5px rgba(128, 155, 208, 0.742), 0px 2px 3px rgba(235, 242, 255, 0.902), 0px 1px 1px rgba(0, 0, 0, 0.9);
+    text-align: center;
+}
+
 .inputSlider {
-    opacity: 1;
     width: 25px;
     height: 20px;
-    cursor: pointer;
-    transition: opacity .2s;
     border-radius: 3px;
     position: relative;
 }
@@ -78,30 +73,20 @@ inputSliderText {
     top: 5vh;
 }
 
-.buttons:hover {
-    transition: opacity .2s;
-}
-
-
 .results {
-    text-shadow: 0px 2px 3px rgba(128, 155, 208, 0.742), 0px 2px 3px rgba(216, 230, 255, 0.902), 0px 1px 1px rgba(0, 0, 0, 0.9);
-    justify-content: center;
-    position: relative;
-    top: 8vh;
-    overflow:hidden;
-    width: 30vw;
-    white-space: pre-line;
     background-color: #0d0a2e;
-    overflow-y: scroll;
+    text-shadow: 0px 2px 3px rgba(128, 155, 208, 0.742), 0px 2px 3px rgba(216, 230, 255, 0.902), 0px 1px 1px rgba(0, 0, 0, 0.9);
+    border: 2px solid rgb(233, 233, 242);
+    width: 30vw;
     height: 38vh;
+    top: 8vh;
+    position: relative;
     display: block;
-
-}
-
-.sectionLeft {
-    position:absolute;
-    left:0px;
-    margin: 0;
+    justify-content: center;
+    overflow:hidden;
+    white-space: pre-line;
+    overflow-y: scroll;
+    resize: both;
 }
 
 .resultDiv {
@@ -118,8 +103,8 @@ inputSliderText {
     display: flex;
     flex-direction: column;
     flex-grow: 1;
+    border: 2px solid #ffffff;
 }
-
 
 @media screen and (width <= 600px) {
   
@@ -144,6 +129,6 @@ inputSliderText {
     background-color: #050427;
     border: 1rem solid #030525f2;
   }
-
-
 }
+
+
