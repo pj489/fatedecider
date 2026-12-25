@@ -10,7 +10,7 @@
     <h1>Fate Decider</h1>
     <div id="wrapperBox" class="wrapper">
         <h2><wbr>
-            Will <input type="text" class="actionInput" id="actionDescription" value="Action.."> 
+            Will <input type="text" class="actionInput" id="actionDescription"  placeholder="Action.."> 
             happen? Click the button below to roll a number!
         </h2>
         <div id="sectionLeft">
@@ -27,22 +27,16 @@
                 <div class="inputSlider">
                     <input type="range" min="1" max="5" value="3" class="slider" id="randomSlider">
                 </div>
-                
             </div>
-                <div resultArea>
-                    <div class="buttons">
-                        <button id="buttonOK">Roll dice</button>
-                    </div>
-                    <div id="results" class="results">
-                        <div id="resultDiv"></div>
-                    </div>
+                <div class="buttons">
+                    <button id="buttonOK">Roll dice</button>
+                </div>
+                <div id="results" class="results">
+                    <div id="resultDiv"></div>
                 </div>
         </div>
-        <div id="sectionRight">
-            <div id="latestResult">
-            </div>
-        </div>
+        <div id="sectionRight" class="sectionRight"></div>
     </div>
-    <script src="script.jsx"></script>
+    <script src="script.js"></script>
 </body>
 </html>
