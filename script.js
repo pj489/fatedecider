@@ -40,9 +40,11 @@ document.getElementById("buttonOK").addEventListener("click", function (){
             break;
     }
 
-    actionValue.length > 0 ? textResult = document.createTextNode("> " + action.value + " was"+ textAn + criticalText + " " +successText+".\n") 
-    :
-    textResult = document.createTextNode("> " + phActionArray[(Math.floor(Math.random() * 10))]+ " was"+ textAn + criticalText + " " +successText+".\n");
+
+    actionPhrase = actionValue.length > 0 ? actionValue : phActionArray[Math.floor(Math.random() * phActionArray.length)];
+    textResult = document.createTextNode("> " + actionPhrase + " was" + textAn + criticalText + " " + successText +".\n");
+    
+    
     resultBox.appendChild(textResult);
     resultBox.scrollIntoView({behavior: "smooth", block: "end"});
 });

@@ -104,11 +104,11 @@ h1 {
     width:25vh;
     height:15vh;
   }
-  .sectionLeftClass
+  #sectionLeft
   {
     font-size: 1em;
   }
-  .body 
+  body 
   {
     background-color: #050427;
     border: 1rem solid #030525f2;
