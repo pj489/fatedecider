@@ -1,4 +1,4 @@
-# Fate Decider
+# Story Decider
 first or second javascript
 
 -Based on two sliders, calculates/rolls whether a custom (user-input) action was a success or failure. 
@@ -44,7 +44,7 @@ A random float number is rolled. If the number is under 0.05 or over 0.95, it is
 # Website -
 
 This page is ran using Cloudflare at 
-https://fatedecider.luck-roller.workers.dev/
+https://storydecider.luck-roller.workers.dev/
 
 # Setup/Troubleshooting information -
 
