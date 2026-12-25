@@ -37,3 +37,13 @@ A random float number is rolled. If the number is under 0.05 or over 0.95, it is
 This page is ran using Cloudflare at 
 https://fatedecider.luck-roller.workers.dev/
 
+
+Setup/Troubleshooting information -
+
+Runs Javascript
+Can run with browser
+Seems to work on mobile
+
+Probably not required -
+Native browser - Firefox 162.0
+Native OS - Linux 7.3.8-1-cachyos KDE 6.8.4
