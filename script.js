@@ -1,30 +1,33 @@
 
 const resultBox = document.getElementById("resultDiv");
 const phActionArray = ["Running", "Climbing", "Fighting", "Speaking", "Adventuring", "Studying", "Drawing", "Maintaining", "Writing", "Cooking"];
-
+const success = {value: -1};
 
 document.getElementById("buttonOK").addEventListener("click", function (){
     
     let action = document.getElementById("actionDescription");
     let likeliness = document.getElementById("likelinessSlider");
-    let randomness = document.getElementById("randomSlider")
+    let randomness = document.getElementById("randomSlider");
     let actionValue = action.value;
+    let textAn = " a ";
+    let textResult;
+
 
     let combinedChance = (likeliness.value * 5 + randomness.value * 5) * 2;
-    if (combinedChance == 100) { combinedChance = 95; }
+    if (combinedChance == 100) { combinedChance = 95; };
     let resultingOdds = Math.floor(Math.random() * 100);
     if (resultingOdds > combinedChance) {
-        success = 0;
+        success.value = 0;
     }  
     else {
-        success = 1;
+        success.value = 1;
     } 
     resultingOdds = 100-resultingOdds;
     console.log(resultingOdds);
-    let successText = randomSuccessText(success);
+    let successText = randomSuccessText(success.value);
     let randomLuck = Math.random();
     let criticalText = criticalHitCalc(randomLuck);
-    let resultDiv = document.getElementById("resultDiv");
+    
     switch (criticalText) {
         case "expected":
         case "unremarkable": 
@@ -40,7 +43,7 @@ document.getElementById("buttonOK").addEventListener("click", function (){
     actionValue.length > 0 ? textResult = document.createTextNode("> " + action.value + " was"+ textAn + criticalText + " " +successText+".\n") 
     :
     textResult = document.createTextNode("> " + phActionArray[(Math.floor(Math.random() * 10))]+ " was"+ textAn + criticalText + " " +successText+".\n");
-    resultDiv.appendChild(textResult);
+    resultBox.appendChild(textResult);
     resultBox.scrollIntoView({behavior: "smooth", block: "end"});
 });
 

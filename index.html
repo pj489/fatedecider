@@ -9,20 +9,21 @@
 <body>
     <h1>Story Decider</h1>
     <div id="wrapperBox" class="wrapper">
-        <h2><wbr>
-            Will <input type="text" class="actionInput" id="actionDescription"  placeholder="Action.."> 
-            happen? Click the button below to roll a number!
-        </h2>
+        <div class="actionHeader">
+            <label for="actionDescription">Will</label>
+            <input type="text" class="actionInput" id="actionDescription"  placeholder="Action.."> 
+            <span>happen? Click the button below to roll a number!</span>
+        </div>
         <div id="sectionLeft">
             <div class="inputBoxes">
                 <div class="inputSliderText">
-                    <h3>How likely is your scenario? (1-5)</h3>
+                    <label for="likelinessSlider">How likely is your scenario? (1-5)</h3>
                 </div>
                 <div class="inputSlider">
                     <input type="range" min="1" max="5" value="3" class="slider" id="likelinessSlider">
                 </div>
                 <div class="inputSliderText">
-                    <h3>How likely are general events? (1-5)</h3>
+                    <label for="randomSlider">How likely are general events? (1-5)</h3>
                 </div>
                 <div class="inputSlider">
                     <input type="range" min="1" max="5" value="3" class="slider" id="randomSlider">
