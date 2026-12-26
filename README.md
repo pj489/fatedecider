@@ -7,6 +7,10 @@ first or second javascript
 
 -Includes critical chances that are independent of slider values.
 
+-The strings are made with predefined arrays that have adjectives and nouns in them. They are randomized based on the results. The strings aren't saved.
+
+-With the files, this can run offline.
+
 
 
 # Math -
@@ -41,16 +45,51 @@ Criticals -
 
 A random float number is rolled. If the number is under 0.05 or over 0.95, it is a critical. Otherwise, it is a normal. This is not impacted by the sliders.
 
-# Website -
 
-This page is ran using Cloudflare at 
+# Tech Stack
+
+Code - HTML, CSS, Javascript
+
+Hosting - Cloudflare Workers
+
+No user data, authentication, etc.
+
+
+
+# Instructions
+
+By link-
+
+If it is still running, the project is hosted at 
 https://storydecider.luck-roller.workers.dev/
 
-# Setup/Troubleshooting information -
 
-Runs Javascript
+Locally -
 
-Can run with browser
+Have the files by downloading them or something else.
+
+Run index.HTML in a browser while having the other files(script.js, style.css, textFunctions.js) in the same folder as index.HTML.
+
+
+# Project Structure
+
+-StoryDecider-
+
+---README.md
+
+---index.html
+
+---script.js
+
+---style.css
+
+---textFunctions.js
+
+
+
+
+# Troubleshooting information -
+
 
 Seems to work on mobile
 
@@ -60,6 +99,7 @@ Probably not required -
 Native browser - Firefox 162.0
 
 Native OS - Linux 7.3.8-1-cachyos KDE 6.8.4
+
 
 
 
