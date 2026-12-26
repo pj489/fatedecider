@@ -61,7 +61,7 @@ h1 {
     background-color: #0d0a2e;
     text-shadow: 0px 2px 3px rgba(128, 155, 208, 0.742), 0px 2px 3px rgba(216, 230, 255, 0.902), 0px 1px 1px rgba(0, 0, 0, 0.9);
     border: 2px solid rgb(233, 233, 242);
-    width: 30vw;
+    width: 100%;
     height: 38vh;
     top: 8vh;
     position: relative;

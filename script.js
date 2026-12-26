@@ -1,7 +1,16 @@
 
+import { randomSuccessText, criticalHitCalc, criticalHitTest, successTest } from "./modules/textFunctions.js";
+
 const resultBox = document.getElementById("resultDiv");
 const phActionArray = ["Running", "Climbing", "Fighting", "Speaking", "Adventuring", "Studying", "Drawing", "Maintaining", "Writing", "Cooking"];
-const success = {value: -1};
+const textArrayR = ["normal", "regular", "common", "standard", "trivial", "balanced", "typical", "expected", "homely", "predictable", "unremarkable", "average", "unexceptional"];
+const textArrayC = ["critical", "big", "huge", "particular", "pivotal", "key", "weird", "odd", "great", "decisive"];
+const textArrayW = ["success", "victory", "win"];
+const textArrayL = ["failure", "defeat", "disappointment"];
+
+
+
+ 
 
 document.getElementById("buttonOK").addEventListener("click", function (){
     
@@ -11,6 +20,13 @@ document.getElementById("buttonOK").addEventListener("click", function (){
     let actionValue = action.value;
     let textAn = " a ";
     let textResult;
+    let success = {value: -1};
+
+    let successText = "";
+    let successTextNumber = -1;
+
+    let criticalText = "";
+    let criticalTextNumber = -1;
 
 
     let combinedChance = (likeliness.value * 5 + randomness.value * 5) * 2;
@@ -23,10 +39,11 @@ document.getElementById("buttonOK").addEventListener("click", function (){
         success.value = 1;
     } 
     resultingOdds = 100-resultingOdds;
-    console.log(resultingOdds);
-    let successText = randomSuccessText(success.value);
+
+
+    successText = randomSuccessText(success.value, textArrayW, textArrayL, successText, successTextNumber);
     let randomLuck = Math.random();
-    let criticalText = criticalHitCalc(randomLuck);
+    criticalText = criticalHitCalc(randomLuck, criticalText, criticalTextNumber, textArrayR, textArrayC);
     
     switch (criticalText) {
         case "expected":
@@ -41,53 +58,36 @@ document.getElementById("buttonOK").addEventListener("click", function (){
     }
 
 
-    actionPhrase = actionValue.length > 0 ? actionValue : phActionArray[Math.floor(Math.random() * phActionArray.length)];
+    const actionPhrase = actionValue.length > 0 ? actionValue : phActionArray[Math.floor(Math.random() * phActionArray.length)];
     textResult = document.createTextNode("> " + actionPhrase + " was" + textAn + criticalText + " " + successText +".\n");
+    
+    
+    resultBox.appendChild(textResult);
+    textResult = document.createTextNode( criticalText + "\n");
     
     
     resultBox.appendChild(textResult);
     resultBox.scrollIntoView({behavior: "smooth", block: "end"});
 });
 
-function randomSuccessText(success) {
-    let successText = "";
-    let successTextNumber = -1;
-    let textArrayW = ["success", "victory", "win"];
-    let textArrayL = ["failure", "defeat", "disappointment"];
-    switch (success) {
-        case 1:
-            successTextNumber = (Math.floor(Math.random() * 3));
-            successText = textArrayW[successTextNumber];
-            break;
 
-        case 0:
-            successTextNumber = (Math.floor(Math.random() * 3));
-            successText = textArrayL[successTextNumber];
-            break;
+document.getElementById("buttonTest").addEventListener("click", function (){
+    
+    let likeliness = document.getElementById("likelinessSlider");
+    let randomness = document.getElementById("randomSlider");
+    let textResult;
+    let successText = successTest(likeliness, randomness);
 
-    }
-    console.log("successtext is "+ successText);
-    return successText;
-}
+    let criticalText = criticalHitTest();
 
-function criticalHitCalc(randomLuck) {
-    let criticalText = "";
-    randomLuck > 0.05 ? (randomLuck > 0.95 ? criticalText = "critical" : criticalText = "normal"):criticalText = "critical";
-    let criticalTextNumber = -1;
-    let textArrayR = ["normal", "regular", "common", "standard", "trivial", "balanced", "typical", "expected", "homely", "predictable", "unremarkable", "average", "unexceptional"];
-    let textArrayC = ["critical", "big", "huge", "particular", "pivotal", "key", "weird", "odd", "great", "decisive"];
-    switch (criticalText) {
-        case "normal":
-            criticalTextNumber = (Math.floor(Math.random() * 13));
-            criticalText = textArrayR[criticalTextNumber];
-            break;
 
-        case "critical":
-            criticalTextNumber = (Math.floor(Math.random() * 10));
-            criticalText = textArrayC[criticalTextNumber];
-            break;
-
-    }
-    return criticalText;
-}
-
+       textResult = document.createTextNode(">" + successText + "\n");
+    
+    
+    resultBox.appendChild(textResult);
+    textResult = document.createTextNode(">" + criticalText + "\n");
+    
+    
+    resultBox.appendChild(textResult);
+    resultBox.scrollIntoView({behavior: "smooth", block: "end"});
+});
