@@ -1,5 +1,5 @@
 
-import { randomSuccessText, criticalHitCalc, criticalHitTest, successTest } from "./modules/textFunctions.js";
+import { randomSuccessText, criticalHitCalc, criticalHitTest, successTest } from "./textFunctions.js";
 
 const resultBox = document.getElementById("resultDiv");
 const phActionArray = ["Running", "Climbing", "Fighting", "Speaking", "Adventuring", "Studying", "Drawing", "Maintaining", "Writing", "Cooking"];
