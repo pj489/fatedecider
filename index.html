@@ -20,13 +20,14 @@
                     <label for="likelinessSlider">How likely is your scenario? (1-5)</label>
                 </div>
                 <div class="inputSlider">
-                    <input type="range" min="1" max="5" value="3" class="slider" id="likelinessSlider">
-                </div>
+                    <input type="range" min="1" max="5" value="3" class="slider" id="likelinessSlider" oninput="likelinessOutput.value = likelinessSlider.value">
+                    <output id="likelinessOutput">3</output>
                 <div class="inputSliderText">
                     <label for="randomSlider">How likely are general events? (1-5)</label>
                 </div>
                 <div class="inputSlider">
-                    <input type="range" min="1" max="5" value="3" class="slider" id="randomSlider">
+                    <input type="range" min="1" max="5" value="3" class="slider" id="randomSlider" oninput="randomOutput.value = randomSlider.value">
+                    <output id="randomOutput">3</output>
                 </div>
             </div>
                 <div class="buttons">

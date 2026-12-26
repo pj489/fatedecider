@@ -44,10 +44,7 @@ h1 {
 }
 
 .inputSlider {
-    width: 25px;
-    height: 20px;
-    border-radius: 3px;
-    position: relative;
+    padding: 3px;
 }
 
 .buttons {

@@ -63,10 +63,6 @@ document.getElementById("buttonOK").addEventListener("click", function (){
     
     
     resultBox.appendChild(textResult);
-    textResult = document.createTextNode( criticalText + "\n");
-    
-    
-    resultBox.appendChild(textResult);
     resultBox.scrollIntoView({behavior: "smooth", block: "end"});
 });
 
@@ -91,3 +87,6 @@ document.getElementById("buttonTest").addEventListener("click", function (){
     resultBox.appendChild(textResult);
     resultBox.scrollIntoView({behavior: "smooth", block: "end"});
 });
+
+
+
