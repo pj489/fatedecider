@@ -55,7 +55,7 @@ function successTest(likeliness, randomness) {
         timesTested -= 1
     }
     
-    let totalCount = successCount + failureCount
+    let totalCount = successCount += failureCount
     successCount = successCount - failureCount;
     let successTest = ("Success Test -- Times tested: " + totalCount + " -- Successes: " + successCount + " -- Failures: " + failureCount)
     return successTest
@@ -75,7 +75,7 @@ function criticalHitTest() {
         timesTested -= 1
     }
     
-    let totalCount = criticalCount + normalCount
+    let totalCount = criticalCount += normalCount
     criticalCount = criticalCount - normalCount;
     let criticalTest = ("Critical Test -- Times tested: " + totalCount + " -- Criticals: " + criticalCount + " -- Normals: " + normalCount)
     return criticalTest
